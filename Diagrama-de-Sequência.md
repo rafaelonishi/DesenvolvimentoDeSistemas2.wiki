@@ -1,1 +1,1 @@
-.
+![](C:/Users/caiqu/OneDrive/Desktop/Mackenzie/Desenvolvimento%202/Projeto/Diagrama_Sequencia.png).
